@@ -1,0 +1,452 @@
+[
+ {
+  "phase": "1. Antes de Rankear",
+  "items": [
+   [
+    "Campeón",
+    "No probar campeones — ir a lo seguro siempre",
+    "Pre-partida"
+   ],
+   [
+    "Rol",
+    "No cambiar de rol a último minuto",
+    "Pre-partida"
+   ],
+   [
+    "Mentalidad base",
+    "Juega como si todos fueran Challenger — sin autopilot, cada acción tiene propósito",
+    "Pre-partida"
+   ],
+   [
+    "Modo focus",
+    "Modo streamer: deja de ver rangos enemigos, foco total en lo propio",
+    "Pre-partida"
+   ]
+  ]
+ },
+ {
+  "phase": "2. Draft",
+  "items": [
+   [
+    "Orden de picks",
+    "Usualmente: 1 JG → 2 ADC → 3 SUPP → 4 MID → 5 TOP (ajusta según lado y si el enemigo ya pickó)",
+    "Draft"
+   ],
+   [
+    "Composición tanque",
+    "Si top no es tanque → JG debe ser tanque. Si JG no es tanque → SUPP debe serlo",
+    "Draft"
+   ],
+   [
+    "Daño mixto",
+    "¿Está el daño dividido entre AP y AD?",
+    "Draft"
+   ],
+   [
+    "Hechizos",
+    "Si llevan mucho CC → ADC lleva Limpiar",
+    "Draft"
+   ],
+   [
+    "Flex picks",
+    "Si un champ puede ir 2-3 roles y encaja en la comp → pickéalo para confundir",
+    "Draft"
+   ]
+  ]
+ },
+ {
+  "phase": "3. Loading Screen",
+  "items": [
+   [
+    "Win conditions",
+    "Definir WIN CONDITION aliada Y enemiga",
+    "Loading"
+   ],
+   [
+    "Escala",
+    "¿Quién gana late? ¿Aceleramos o esperamos?",
+    "Loading"
+   ],
+   [
+    "Amenazas",
+    "¿Quién puede borrar a nuestros carries?",
+    "Loading"
+   ],
+   [
+    "Prioridad de líneas",
+    "¿Qué líneas tienen prio? ¿Dónde habrá ganks o dives?",
+    "Loading"
+   ],
+   [
+    "Comp enemiga",
+    "Engage / Disengage / CC / Burst — identificar el patrón",
+    "Loading"
+   ],
+   [
+    "Plan de jungla",
+    "¿El JG invade o farmea? ¿Start? ¿Path? ¿Posición a 3:15?",
+    "Loading"
+   ]
+  ]
+ },
+ {
+  "phase": "4. Early Game",
+  "items": [
+   [
+    "Trackear JG enemigo",
+    "Wardear raptors (usualmente el mid). Trackearlo desde lvl 1",
+    "Early"
+   ],
+   [
+    "Proteger que nos trackeen",
+    "Mid/soporte cubren la zona de raptor para que no warden. Limpiar si wardean (depende del lado del mapa)",
+    "Early"
+   ],
+   [
+    "Minimapa",
+    "Mirar el mapa cada ~5 segundos — sin excepción",
+    "Early"
+   ],
+   [
+    "Wards clave",
+    "Plantar wards a 2:50 / 5:00 / 8:00",
+    "Early"
+   ],
+   [
+    "Escarabajo del río",
+    "Ganando línea + JG va → TODOS rotan. Perdiendo → no pelear, JG va al otro cangrejo",
+    "Early"
+   ],
+   [
+    "Wave management",
+    "Freeze si vas ganando (solo hasta min 6-7). Slowpush antes de base o roam",
+    "Early"
+   ],
+   [
+    "Trades",
+    "No morir por tradear — solo con ventaja: números / visión / cooldowns listos",
+    "Early"
+   ],
+   [
+    "Respetar spikes",
+    "Respetar nivel 6 / primer item / summoners enemigos",
+    "Early"
+   ],
+   [
+    "Gankeo — vida aliada",
+    "Mirar la vida de tus lanes antes de gankear: ¿pueden darte cover o estás solo?",
+    "Early"
+   ]
+  ]
+ },
+ {
+  "phase": "5. Mid Game",
+  "items": [
+   [
+    "Prio en medio siempre",
+    "La torre más importante del juego. Antes de cualquier objetivo → prio mid. ADC la toma; si necesita ayuda va con JG/SUPP, luego se mueven al objetivo",
+    "Mid"
+   ],
+   [
+    "Soporte no ir directo a bot",
+    "Siempre que el soporte salga de base tiene que abrir por medio, luego baja a bot o sube top según el objetivo cercano",
+    "Mid"
+   ],
+   [
+    "Forzar en medio",
+    "Si hay 2 en sides → ventana de ~20s para forzar 3v5 en mid antes de que los sidelanes pushen",
+    "Mid"
+   ],
+   [
+    "Tempo tras kill",
+    "Kill → acción inmediata de equipo antes de que el rival responda (push / obj / base)",
+    "Mid"
+   ],
+   [
+    "Tempo completo",
+    "Kill → Push → Base → Spike antes que el rival",
+    "Mid"
+   ],
+   [
+    "Rotaciones",
+    "Torre top caída → rotar / invadir / presionar mid inmediatamente",
+    "Mid"
+   ],
+   [
+    "Side play",
+    "Si no podemos responder a una jugada → buscar otra play al otro lado del mapa",
+    "Mid"
+   ],
+   [
+    "Side play defensiva",
+    "Si aliados hicieron una play en un lado → cuidado con respuesta enemiga alrededor tuyo",
+    "Mid"
+   ],
+   [
+    "No pelear sin razón",
+    "Bailar / presionar / zonear > pelear porque sí",
+    "Mid"
+   ],
+   [
+    "Sides — no dejarse iniciar",
+    "No dejar que nos inicien si estamos pusheando sides",
+    "Mid"
+   ],
+   [
+    "TP",
+    "Solo si cambia algo importante. Flexible mid → usar casi siempre. Top → opcional",
+    "Mid"
+   ],
+   [
+    "Splitpush",
+    "Solo si el equipo puede aguantar + hay visión + tienes TP. O si vamos perdiendo y no podemos 5v5",
+    "Mid"
+   ],
+   [
+    "Visión ofensiva",
+    "Si vas ganando → pinks en zona enemiga para presionar",
+    "Mid"
+   ],
+   [
+    "Visión defensiva",
+    "Si vas perdiendo → pinks para proteger la base",
+    "Mid"
+   ],
+   [
+    "Ward post-escarabajo",
+    "Wardear JG enemiga luego del escarabajo para ver 2do pathing (paralelo vs contrario)",
+    "Mid"
+   ],
+   [
+    "Wards flancos",
+    "Wardear flancos y entradas de jungla antes de cualquier objetivo",
+    "Mid"
+   ],
+   [
+    "Fake check",
+    "Simular que entras al arbusto para detectar enemigos sin arriesgarte (tanque con soporte detrás)",
+    "Mid"
+   ],
+   [
+    "Sweeper con intención",
+    "Sweepear con objetivo claro. Si el supp enemigo no tiene wards → descifrar dónde los puso",
+    "Mid"
+   ],
+   [
+    "Dragones",
+    "Priorizar drags. Si bot pierde mucho → invadir JG para nivel, luego pedir ayuda al equipo para el 3er drag",
+    "Mid"
+   ],
+   [
+    "Tradear objetivos",
+    "Saber cuándo un objetivo es mejor que otro — no jugar a tenerlo todo perfecto",
+    "Mid"
+   ],
+   [
+    "Tomar mid con Heraldo",
+    "Si no está tumbada la torre de mid → usar el Heraldo para tumbarla y abrir el mapa",
+    "Mid"
+   ],
+   [
+    "Luego del Barón",
+    "Esperar que los solo laners pushen antes de avanzar",
+    "Mid"
+   ]
+  ]
+ },
+ {
+  "phase": "6. Teamfights",
+  "items": [
+   [
+    "Revisar CDs antes",
+    "Mirar rápido CDs propios y enemigos antes de entrar",
+    "TF"
+   ],
+   [
+    "No entrar sin alcance",
+    "No entrar si el equipo no tiene alcance para hacer daño o está zoneado",
+    "TF"
+   ],
+   [
+    "Baitear CC",
+    "Baitear el CC enemigo antes de entrar con el engage real",
+    "TF"
+   ],
+   [
+    "Chaining CC",
+    "Encadenar tu CC con el de aliados para máximo control",
+    "TF"
+   ],
+   [
+    "No chasear en TF",
+    "No perseguir una kill saliendo de la TF — quedarse y ayudar al equipo",
+    "TF"
+   ],
+   [
+    "Target focus",
+    "Priorizar el target correcto — no el más cercano",
+    "TF"
+   ],
+   [
+    "Posicionamiento",
+    "Frágiles atrás. Engage desde flancos. Tenacidad / Cleanse / Stopwatch según matchup",
+    "TF"
+   ],
+   [
+    "Peel ADC",
+    "Proteger al ADC con CC, escudos y posición. Dejarle las kills para que haga snowball",
+    "TF"
+   ],
+   [
+    "Si no ganas frontline",
+    "Si no ganamos de frente → flanquear",
+    "TF"
+   ],
+   [
+    "Jugar con el más fuerte",
+    "Teamplay alrededor del campeón más fed o con mayor impacto en este momento",
+    "TF"
+   ],
+   [
+    "Marcar summoners",
+    "Marcar en el chat los hechizos enemigos gastados. SUPP los registra en el chat — obligatorio",
+    "TF"
+   ],
+   [
+    "Si nos van a acabar",
+    "Eliminar la oleada para que no acaben la base",
+    "TF"
+   ],
+   [
+    "Romper espíritu",
+    "Si el enemigo no se rinde y hay un carry enemigo → eliminarlo para cerrar el comeback",
+    "TF"
+   ]
+  ]
+ },
+ {
+  "phase": "7. Late Game / Cierre",
+  "items": [
+   [
+    "Post-pelea",
+    "Ganar pelea → push inmediato + tomar objetivo — cero tiempo muerto",
+    "Late"
+   ],
+   [
+    "Barón — regla",
+    "Con Barón NO pelear en jungla enemiga",
+    "Late"
+   ],
+   [
+    "Barón — tempo",
+    "Back luego de Barón para tener mismo tempo antes de pushear",
+    "Late"
+   ],
+   [
+    "Ventaja alta",
+    "Convertir kills en objetivos: torres / dragones / Nashor — no en más kills",
+    "Late"
+   ],
+   [
+    "No suicidarse por X",
+    "No morir por un objetivo menor. Excepción: Barón, 3er drag, Alma",
+    "Late"
+   ],
+   [
+    "No regalar ventaja",
+    "Si vas ganando → no inventar plays arriesgadas innecesarias",
+    "Late"
+   ],
+   [
+    "Oro sin presión = nada",
+    "El oro sin presión no gana partidas — siempre convertir a presión de mapa",
+    "Late"
+   ],
+   [
+    "Mapa neutro = perdido",
+    "Mapa neutro equivale a ventaja perdida — siempre tener algo presionando",
+    "Late"
+   ],
+   [
+    "Asfixia lenta",
+    "Ahogar lento es mejor que forzar — no dejar que el enemigo recupere gratis",
+    "Late"
+   ],
+   [
+    "Visión antes de obj",
+    "Negar visión enemiga antes de cualquier objetivo grande",
+    "Late"
+   ],
+   [
+    "Cierre",
+    "Ganar pelea → ALGO debe caer (torre / inhibidor / nexo)",
+    "Late"
+   ],
+   [
+    "Si dudas",
+    "Si dudas → push + visión. Nunca avanzar sin visión",
+    "Late"
+   ],
+   [
+    "Cazadas",
+    "Identificar cuándo el enemigo está fuera de posición → cazarlo antes del objetivo",
+    "Late"
+   ]
+  ]
+ },
+ {
+  "phase": "8. Mentalidad Avanzada",
+  "items": [
+   [
+    "No seguir malas calls",
+    "Si la call es mala → no ejecutarla aunque el equipo presione",
+    "Siempre"
+   ],
+   [
+    "Castiga errores",
+    "Castigar errores del rival > inventar plays propias",
+    "Siempre"
+   ],
+   [
+    "Solución > problema",
+    "No centrarse en el problema → centrarse en la solución",
+    "Siempre"
+   ],
+   [
+    "Revisión de items",
+    "Revisar TAB constantemente con intención — no por inercia",
+    "Siempre"
+   ],
+   [
+    "Botas",
+    "Comprar botas según el matchup y la comp enemiga (no automático)",
+    "Siempre"
+   ],
+   [
+    "Itemización",
+    "Ajustar build según comp y estado de la partida — no build estática",
+    "Siempre"
+   ],
+   [
+    "Engaño / finta",
+    "Fintear al enemigo antes de ejecutar la jugada real",
+    "Siempre"
+   ],
+   [
+    "Presión 2v3",
+    "Forzar 2-3 enemigos sin morir = victoria de mapa aunque no mates",
+    "Siempre"
+   ],
+   [
+    "Skip campamentos",
+    "Skipear sapo/rocas si faltan ~40s para drag → lobos into raptors (o al revés) → drag",
+    "Siempre"
+   ],
+   [
+    "Liderazgo",
+    "Pingea / rota / marca el ritmo — no esperes que el equipo lo haga",
+    "Siempre"
+   ]
+  ]
+ }
+]
