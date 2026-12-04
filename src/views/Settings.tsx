@@ -1,18 +1,33 @@
 import { useRef } from 'react'
 import type { Settings as S } from '../types'
-import { exportBackup, importBackup, resetAll, update, useStore } from '../lib/store'
+import { exportBackup, importBackup, resetAll, update, useSession, useStore } from '../lib/store'
+import { logout } from '../lib/firebase'
+import { LEAGUES } from '../lib/leagues'
 import { Card, ChampionInput, PageHead } from '../components/ui'
 
 export function Settings() {
   const s = useStore()
+  const { user } = useSession()
   const fileRef = useRef<HTMLInputElement>(null)
   const set = <K extends keyof S>(k: K, v: S[K]) => update((st) => { st.settings[k] = v })
   const n = (v: string, min: number, max: number) => Math.max(min, Math.min(max, Number(v) || min))
 
   return (
     <div className="page">
-      <PageHead kicker="Configuración" title="Ajustes" sub="Todo se guarda en este navegador. Haz copia de seguridad de vez en cuando." />
+      <PageHead kicker="Configuración" title="Ajustes" sub="Tus datos se guardan en la nube (Firebase) con tu cuenta de Google: los ves igual en el PC y en el móvil." />
       <div className="grid-2">
+        <Card title="Cuenta">
+          <div className="account">
+            {user?.photoURL && <img src={user.photoURL} alt="" referrerPolicy="no-referrer" />}
+            <div>
+              <b>{user?.displayName}</b>
+              <div className="muted small">{user?.email}</div>
+            </div>
+            <span className="spacer" />
+            <button className="soft" onClick={() => logout()}>Cerrar sesión</button>
+          </div>
+          <p className="muted small">La liga filtra conceptos y videos: solo ves lo que aplica a tu nivel (puedes cambiar el filtro en cada pantalla).</p>
+        </Card>
         <Card title="Perfil">
           <div className="form">
             <label>Nombre / Riot ID<input value={s.settings.playerName} onChange={(e) => set('playerName', e.target.value)} placeholder="Ej: Yim" /></label>
@@ -25,8 +40,16 @@ export function Settings() {
               </label>
             </div>
             <div className="row2">
-              <label>Rango actual<input value={s.settings.rank} onChange={(e) => set('rank', e.target.value)} placeholder="Ej: Esmeralda 2" /></label>
-              <label>Meta<input value={s.settings.goal} onChange={(e) => set('goal', e.target.value)} placeholder="Ej: Diamante" /></label>
+              <label>Tu liga actual
+                <select value={LEAGUES.find((l) => s.settings.rank.startsWith(l)) || ''} onChange={(e) => set('rank', e.target.value)}>
+                  <option value="">—</option>{LEAGUES.slice(1).map((l) => <option key={l}>{l}</option>)}
+                </select>
+              </label>
+              <label>Meta
+                <select value={LEAGUES.find((l) => s.settings.goal.startsWith(l)) || ''} onChange={(e) => set('goal', e.target.value)}>
+                  <option value="">—</option>{LEAGUES.slice(1).map((l) => <option key={l}>{l}</option>)}
+                </select>
+              </label>
             </div>
           </div>
         </Card>
@@ -44,7 +67,7 @@ export function Settings() {
           </div>
         </Card>
         <Card title="Copia de seguridad">
-          <p className="muted small">Descarga un archivo con todos tus datos (conceptos, partidas, matchups, videos) para guardarlo o pasarlo a otro ordenador.</p>
+          <p className="muted small">Tus datos ya están en la nube. Además puedes descargar un archivo con todo (conceptos, partidas, matchups, videos) por si acaso.</p>
           <div className="form-actions">
             <button className="btn" onClick={exportBackup}>Descargar copia</button>
             <button className="soft" onClick={() => fileRef.current?.click()}>Restaurar copia</button>
@@ -57,7 +80,7 @@ export function Settings() {
           }} />
         </Card>
         <Card title="Zona peligrosa">
-          <p className="muted small">Borra todo y vuelve a los conceptos iniciales. No se puede deshacer (descarga una copia antes).</p>
+          <p className="muted small">Borra todo tu progreso en la nube y vuelve a los conceptos iniciales. No se puede deshacer (descarga una copia antes).</p>
           <button className="danger" onClick={() => confirm('¿Seguro? Se borrará todo tu progreso.') && resetAll()}>Reiniciar todo</button>
         </Card>
       </div>

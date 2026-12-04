@@ -334,3 +334,48 @@ button.chip:hover { color: var(--text); }
   .fab { display: grid; place-items: center; position: fixed; right: 16px; bottom: 76px; width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-2), var(--accent)); color: #fff; font-size: 26px; box-shadow: 0 10px 30px rgba(255, 77, 85, 0.4); z-index: 41; }
   .bars li { grid-template-columns: 1fr 1.2fr 40px 24px; }
 }
+
+/* ---------- login / cloud ---------- */
+.splash, .login { min-height: 100vh; display: grid; place-items: center; padding: 20px; }
+.splash { gap: 12px; align-content: center; }
+.splash img { width: 64px; height: 64px; border-radius: 16px; animation: pulse 1.4s infinite; }
+@keyframes pulse { 50% { opacity: 0.5; } }
+.login-card { max-width: 420px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 36px 28px; border-radius: 24px; background: linear-gradient(180deg, var(--panel), #0f0f13); border: 1px solid var(--line); box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5); }
+.login-card img { width: 72px; height: 72px; border-radius: 18px; border: 1px solid rgba(255, 77, 85, 0.35); box-shadow: 0 0 40px rgba(255, 77, 85, 0.25); }
+.login-card h1 { font-size: 26px; letter-spacing: -0.02em; }
+.btn.google { background: #fff; color: #1f1f1f; box-shadow: none; padding: 12px 20px; margin-top: 8px; }
+.alert.good { background: var(--good-soft); border: 1px solid rgba(74, 222, 128, 0.35); color: #b9f5cf; }
+.alert.info { background: rgba(138, 180, 255, 0.1); border: 1px solid rgba(138, 180, 255, 0.3); color: #c9dbff; }
+.account { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.account img { width: 40px; height: 40px; border-radius: 50%; }
+.inline-select { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); font-weight: 600; }
+.inline-select select { width: auto; padding: 7px 9px; }
+
+.continue { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 16px; cursor: pointer; background: linear-gradient(90deg, rgba(255, 77, 85, 0.14), var(--panel)); border: 1px solid rgba(255, 77, 85, 0.35); }
+.continue:hover { filter: brightness(1.1); }
+.continue > div { flex: 1; min-width: 0; }
+.continue strong { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.continue-n, .path-n { flex: none; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; font-weight: 800; background: var(--accent-soft); color: #ffb0b4; border: 1px solid rgba(255, 77, 85, 0.3); }
+.path-list { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.path-list li { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; background: var(--panel2); border: 1px solid var(--line); }
+.path-list li.watched { opacity: 0.6; }
+.path-list li.watched .path-n { background: var(--good-soft); color: var(--good); border-color: rgba(74, 222, 128, 0.3); }
+.path-main { flex: 1; min-width: 0; display: flex; flex-direction: column; text-align: left; gap: 2px; }
+.path-main strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.path-main:hover strong { color: #fff; text-decoration: underline; }
+.path-actions { display: flex; gap: 4px; align-items: center; flex: none; }
+.study-nav { display: flex; gap: 8px; justify-content: space-between; margin-top: 14px; flex-wrap: wrap; }
+
+.drive-group + .drive-group { margin-top: 6px; }
+.drive-list { list-style: none; display: flex; flex-direction: column; gap: 4px; }
+.drive-list li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 10px; background: var(--panel2); }
+.drive-list li.have { opacity: 0.55; }
+.drive-list label { display: flex; align-items: center; gap: 10px; cursor: pointer; min-width: 0; }
+.drive-list input { width: auto; }
+.sheet-row { padding: 12px 0; border-top: 1px solid var(--line); }
+.sheet-row:first-child { border-top: 0; padding-top: 0; }
+.sheet-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.tabs-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px; }
+.tabs-table th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--dim); padding: 6px; }
+.tabs-table td { padding: 6px; border-top: 1px solid var(--line); vertical-align: middle; }
+.tabs-table select, .tabs-table input { padding: 6px 8px; }

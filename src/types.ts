@@ -24,6 +24,10 @@ export interface Concept {
   /** came back from a failed review */
   relearn?: boolean
   starred?: boolean
+  /** minimum league where this applies (index into LEAGUES, 0 = all) */
+  eloMin?: number
+  /** sort position */
+  pos?: number
 }
 
 export type Result = 'win' | 'loss'
@@ -75,6 +79,12 @@ export interface Video {
   watched: boolean
   notes: string
   addedAt: string
+  /** position in the study path (lower first) */
+  order?: number
+  eloMin?: number
+  /** Google Drive file id when the video lives in the user's Drive */
+  driveId?: string
+  sizeMb?: number
 }
 
 export interface Settings {

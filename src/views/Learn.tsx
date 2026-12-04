@@ -3,6 +3,7 @@ import type { Concept, ConceptStatus } from '../types'
 import { useStore } from '../lib/store'
 import { activeConcepts, dueReviews, STATUS_LABEL } from '../lib/learning'
 import { norm, pct } from '../lib/util'
+import { fitsLeague, LEAGUES, myLeague } from '../lib/leagues'
 import { Bar, Card, Empty, PageHead } from '../components/ui'
 import { blankConcept, ConceptCard, ConceptForm } from '../components/concepts'
 
@@ -15,6 +16,7 @@ export function Learn() {
   const [q, setQ] = useState('')
   const [editing, setEditing] = useState<Concept | null>(null)
   const [limit, setLimit] = useState(30)
+  const [league, setLeague] = useState<number>(myLeague(s.settings.rank))
 
   const categories = useMemo(() => {
     const map = new Map<string, { total: number; done: number }>()
@@ -39,6 +41,7 @@ export function Learn() {
   const list = s.concepts.filter((c) => {
     if (filter === 'repaso' ? !due.includes(c) : filter !== 'todos' && c.status !== filter) return false
     if (cat !== 'Todas' && c.category !== cat) return false
+    if (!fitsLeague(c.eloMin, league)) return false
     if (q && !norm(`${c.title} ${c.rule} ${c.notes || ''}`).includes(norm(q))) return false
     return true
   })
@@ -83,6 +86,11 @@ export function Learn() {
               </button>
             ))}
           </div>
+          <label className="inline-select">Liga
+            <select value={league} onChange={(e) => setLeague(Number(e.target.value))}>
+              {LEAGUES.map((l, i) => <option key={l} value={i}>{i ? l : 'Todas'}</option>)}
+            </select>
+          </label>
           <input className="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Buscar concepto…" />
         </div>
 

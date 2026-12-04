@@ -4,6 +4,7 @@ import { update, useStore } from '../lib/store'
 import { canStart, masterConcept, pauseConcept, readyToMaster, reviewConcept, startConcept, STATUS_LABEL } from '../lib/learning'
 import { fmtDate, todayIso, uid } from '../lib/util'
 import { Bar, Modal } from './ui'
+import { leagueLabel, LEAGUES } from '../lib/leagues'
 
 const LEVEL = { 1: 'Básico', 2: 'Intermedio', 3: 'Avanzado' } as const
 
@@ -17,6 +18,7 @@ export function ConceptCard({ c, onEdit, compact }: { c: Concept; onEdit?: (c: C
       <div className="concept-top">
         <span className={`pill cat`}>{c.category}</span>
         <span className="pill">{LEVEL[c.level]}</span>
+        {c.eloMin ? <span className="pill">{leagueLabel(c.eloMin)}</span> : null}
         {c.relearn && <span className="pill warn">Repasar de nuevo</span>}
         {due && <span className="pill warn">Toca repaso</span>}
         <button
@@ -124,6 +126,11 @@ export function ConceptForm({ initial, onClose }: { initial: Concept; onClose: (
             </select>
           </label>
         </div>
+        <label>Liga desde la que aplica
+          <select value={c.eloMin || 0} onChange={(e) => set('eloMin', Number(e.target.value))}>
+            {LEAGUES.map((l, i) => <option key={l} value={i}>{leagueLabel(i)}</option>)}
+          </select>
+        </label>
         <div className="row2">
           <label>Video (enlace)<input value={c.videoUrl || ''} onChange={(e) => set('videoUrl', e.target.value)} placeholder="https://…" /></label>
           <label>Minuto<input value={c.videoTime || ''} onChange={(e) => set('videoTime', e.target.value)} placeholder="12:30" /></label>
