@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useSession, useStore } from './lib/store'
 import { login } from './lib/firebase'
 import { DriveImport } from './views/DriveImport'
+import { Vods } from './views/Vods'
 import { dueReviews } from './lib/learning'
 import { Today } from './views/Today'
 import { Learn } from './views/Learn'
@@ -13,13 +14,14 @@ import { Settings } from './views/Settings'
 import { GameForm } from './components/GameForm'
 import { ChampIcon } from './components/ui'
 
-export type View = 'hoy' | 'aprender' | 'partidas' | 'matchups' | 'biblioteca' | 'drive' | 'stats' | 'ajustes'
+export type View = 'hoy' | 'aprender' | 'partidas' | 'matchups' | 'biblioteca' | 'vods' | 'drive' | 'stats' | 'ajustes'
 
 const NAV: { id: View; label: string; icon: string }[] = [
   { id: 'hoy', label: 'Hoy', icon: '⌂' },
   { id: 'aprender', label: 'Aprender', icon: '◆' },
   { id: 'partidas', label: 'Partidas', icon: '☰' },
   { id: 'matchups', label: 'Matchups', icon: '⚔' },
+  { id: 'vods', label: 'VODs Vlad', icon: '🩸' },
   { id: 'biblioteca', label: 'Biblioteca', icon: '▶' },
   { id: 'drive', label: 'Drive', icon: '☁' },
   { id: 'stats', label: 'Stats', icon: '◎' },
@@ -117,6 +119,7 @@ function Shell() {
         {view === 'aprender' && <Learn />}
         {view === 'partidas' && <Games logGame={logGame} />}
         {view === 'matchups' && <Matchups />}
+        {view === 'vods' && <Vods />}
         {view === 'biblioteca' && <Library go={go} />}
         {view === 'drive' && <DriveImport />}
         {view === 'stats' && <Stats />}

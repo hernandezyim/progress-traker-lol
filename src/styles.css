@@ -379,3 +379,14 @@ button.chip:hover { color: var(--text); }
 .tabs-table th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--dim); padding: 6px; }
 .tabs-table td { padding: 6px; border-top: 1px solid var(--line); vertical-align: middle; }
 .tabs-table select, .tabs-table input { padding: 6px 8px; }
+
+/* ---------- VODs ---------- */
+.vod-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.vod { border-radius: 14px; overflow: hidden; background: var(--panel2); border: 1px solid var(--line); display: flex; flex-direction: column; }
+.vod.watched { opacity: 0.65; }
+.vod-thumb { position: relative; aspect-ratio: 16 / 9; width: 100%; display: grid; place-items: center; background: radial-gradient(circle at 30% 20%, rgba(255, 77, 85, 0.35), transparent 55%), linear-gradient(135deg, #2a0a0e, #0d0d12); }
+.vod-thumb:hover .vod-play { transform: scale(1.1); background: var(--accent); }
+.vod-play { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: rgba(255, 255, 255, 0.12); font-size: 18px; transition: transform 0.15s, background 0.15s; }
+.vod-n { position: absolute; top: 10px; left: 10px; min-width: 28px; height: 28px; padding: 0 8px; border-radius: 8px; display: grid; place-items: center; background: rgba(0, 0, 0, 0.6); font-weight: 800; font-size: 13px; }
+.vod.watched .vod-n { background: var(--good); color: #062; }
+.vod-size { position: absolute; bottom: 8px; right: 10px; font-size: 11px; color: var(--muted); background: rgba(0, 0, 0, 0.55); padding: 2px 6px; border-radius: 6px; }

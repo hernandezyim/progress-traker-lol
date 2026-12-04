@@ -237,7 +237,7 @@ function driveIdOf(v: Video) {
   return v.driveId || v.url.match(/drive\.google\.com\/file\/d\/([\w-]+)/)?.[1] || null
 }
 
-function Study({ id, order, onChange, onClose }: { id: string; order: Video[]; onChange: (id: string) => void; onClose: () => void }) {
+export function Study({ id, order, onChange, onClose }: { id: string; order: Video[]; onChange: (id: string) => void; onClose: () => void }) {
   const s = useStore()
   const v = s.videos.find((x) => x.id === id)
   const [fileUrl, setFileUrl] = useState<string | null>(null)
